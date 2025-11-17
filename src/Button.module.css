@@ -1,0 +1,14 @@
+.error{
+    color: red;
+}
+.danger{
+    text-align: center;
+    color: brown;
+}
+.warning{
+    color:yellow;
+}
+
+.sucess{
+    color:green;
+}

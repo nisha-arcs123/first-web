@@ -1,38 +1,74 @@
-.App {
-  text-align: center;
+.logo-img{
+  width: 40px;
+  height: 40px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+
+.modalOverley{
+  width: 100%;
+  position: fixed;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5);
+  display: none;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.modalShow{
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+}
+
+.modalDiv{
+  width: 1320px;
+  height: 550px;
+  background-color: white;
+  position: fixed;
+  left:50%;
+  top:-50%;
+  transition: .3s ease-in;
+  transform: translate(-50%,-50%);
+  text-align: center;
+  z-index: 5;
+  border-radius: 20px;
+}
+
+.showModalDiv{
+  top:63%;
+}
+
+
+.faqOUter{
+  width: 1320px;
+  margin: auto;
+}
+
+.faqOUter .faqItems{
+  border: 1px solid black;
+  margin-bottom: 20px;
+}
+
+.faqOUter .faqItems h2{
+  margin: 0;
+  padding: 10px;
+  background-color: black;
   color: white;
+  cursor: pointer;
+  text-align: left;
 }
 
-.App-link {
-  color: #61dafb;
+
+
+.faqOUter .faqItems p{
+  text-align: left;
+  height:0px;
+  transition: .5s;
+  transform: scaleY(0);
+  padding: 0px;
+  margin: 0;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+
+
+.activeAns{
+  height: auto !important;
+  transform: scaleY(1) !important;
+  padding: 10px !important;
 }

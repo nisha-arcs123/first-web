@@ -1,0 +1,25 @@
+.menu{
+    width: 80%;
+    position: fixed;
+    height: 70vh;
+    list-style: none;
+    text-align: left;
+    left: -100%;
+    transition: .5s ease-in;
+    background-color: yellow;
+    z-index: 99;
+}
+
+.menu ul li{
+    list-style-type: none;
+    padding: 10px;
+}
+
+.micon{
+    position: absolute;
+    right: 0px;
+}
+
+.activeMenu{
+    left: 0%;
+}
